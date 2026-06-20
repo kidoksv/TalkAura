@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime data
+logs/
+*.log
+
+# Docker / local data
+postgres_data/
+redis_data/
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/.packages
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/build/
+flutter_app/.idea/
+
+# Node
+admin/node_modules/
+admin/dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Workspace scratch
+work/
